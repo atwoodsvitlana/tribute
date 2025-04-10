@@ -1,0 +1,49 @@
+#image {
+  display: block;
+  width: 600px;
+  margin: auto;
+  max-width: 100%;
+  border-radius: 15px;
+}
+#img-caption {
+  text-align: center;
+  margin-top: 5px;
+}
+#title {
+  text-align: center;
+}
+h1,
+h2 {
+  font-family: Qwitcher Grypen, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 50px;
+  color: #07581b;
+  text-align: center;
+  margin: 0;
+  padding: 5px;
+}
+
+body {
+  color: #233a03;
+}
+
+a:hover {
+  color: #556308;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #142102;
+}
+ul {
+  list-style-type: none;
+}
+.link {
+  padding-left: 40px;
+}
+.parent {
+  display: flex;
+  flex: 1;
+}
+.padding {
+  padding: 5px;
+}
